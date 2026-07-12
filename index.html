@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🍛 Desi Recipe Master</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+    <!-- ====== MAIN RECIPE CARD ====== -->
+    <div class="recipe-container">
+        <div class="recipe-card" id="recipeCard">
+            
+            <!-- Recipe Header -->
+            <div class="recipe-header">
+                <div class="recipe-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&h=500&fit=crop" alt="Chicken Butter Masala" class="recipe-image" />
+                    <div class="recipe-badge">⭐ Chef's Special</div>
+                </div>
+                <div class="recipe-title-section">
+                    <h1 class="recipe-title">Chicken Butter Masala</h1>
+                    <div class="recipe-meta">
+                        <span class="meta-item"><i class="fas fa-clock"></i> Prep: 55 min</span>
+                        <span class="meta-item"><i class="fas fa-utensil-spoon"></i> Serves: 4</span>
+                        <span class="meta-item"><i class="fas fa-fire"></i> 520 kcal</span>
+                        <span class="meta-item"><i class="fas fa-signal"></i> Medium</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe Body -->
+            <div class="recipe-body">
+                
+                <!-- Ingredients Section -->
+                <div class="section ingredients-section">
+                    <div class="section-header" id="ingredientsToggle">
+                        <h2><i class="fas fa-list-ul"></i> Ingredients</h2>
+                        <button class="toggle-btn" id="ingredientsToggleBtn">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="section-content" id="ingredientsContent">
+                        <ul class="ingredients-list" id="ingredientsList">
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 500 g boneless chicken (bite-sized pieces)</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> ½ cup plain yogurt</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 1 tbsp ginger-garlic paste</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 1 tsp red chili powder</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> ½ tsp turmeric powder</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 1 tsp garam masala</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 1 tsp coriander powder</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 1 tsp cumin powder</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> Salt to taste</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 2 tbsp butter</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 1 tbsp cooking oil</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 2 medium onions (finely chopped)</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 3 medium tomatoes (pureed)</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 10-12 cashew nuts (soaked)</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 1 tsp Kashmiri red chili powder</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> ½ tsp sugar</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> ½ cup fresh cream</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 1 tsp kasuri methi</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> 2 green chilies (slit)</li>
+                            <li><span class="check-box"><i class="fas fa-check"></i></span> Fresh coriander leaves</li>
+                        </ul>
+                        <div class="ingredient-actions">
+                            <button class="btn-sm btn-check-all" id="checkAllBtn"><i class="fas fa-check-double"></i> Check All</button>
+                            <button class="btn-sm btn-uncheck-all" id="uncheckAllBtn"><i class="fas fa-undo"></i> Reset</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Steps Section -->
+                <div class="section steps-section">
+                    <div class="section-header" id="stepsToggle">
+                        <h2><i class="fas fa-list-ol"></i> Instructions</h2>
+                        <button class="toggle-btn" id="stepsToggleBtn">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="section-content" id="stepsContent">
+                        <!-- Progress Bar -->
+                        <div class="progress-wrapper">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progressFill"></div>
+                            </div>
+                            <span class="progress-text" id="progressText">0 / 17 Steps</span>
+                        </div>
+                        
+                        <ol class="steps-list" id="stepsList">
+                            <li data-step="0">Wash chicken thoroughly and pat dry with paper towel.</li>
+                            <li data-step="1">In a bowl, combine yogurt, ginger-garlic paste, turmeric, red chili powder, coriander powder, cumin powder, garam masala, and salt. Mix well.</li>
+                            <li data-step="2">Add chicken to marinade and coat evenly. Refrigerate for 30 min to 4 hours.</li>
+                            <li data-step="3">Soak cashew nuts in warm water for 10-15 min. Blend into smooth paste.</li>
+                            <li data-step="4">Heat 1 tbsp oil and 1 tbsp butter in a heavy-bottomed pan over medium heat.</li>
+                            <li data-step="5">Add marinated chicken and cook for 8-10 min until light golden. Remove and keep aside.</li>
+                            <li data-step="6">In the same pan, add remaining butter. Add onions and sauté until golden brown.</li>
+                            <li data-step="7">Add tomato puree and cook for 8-10 min until oil separates.</li>
+                            <li data-step="8">Add Kashmiri red chili powder and sugar. Stir well.</li>
+                            <li data-step="9">Add cashew paste and cook for 3-4 min while stirring continuously.</li>
+                            <li data-step="10">Add little water if gravy is too thick and bring to gentle simmer.</li>
+                            <li data-step="11">Return cooked chicken to pan and mix well. Cover and cook for 10-12 min until chicken is tender.</li>
+                            <li data-step="12">Crush kasuri methi between palms and add to curry with slit green chilies.</li>
+                            <li data-step="13">Stir in fresh cream and cook for 2-3 min on low heat. Do not boil.</li>
+                            <li data-step="14">Taste and adjust salt or spices if needed.</li>
+                            <li data-step="15">Garnish with fresh coriander leaves and a swirl of cream.</li>
+                            <li data-step="16">Serve hot with butter naan, garlic naan, or jeera rice.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Controls Section -->
+                <div class="controls-section">
+                    <!-- Timer -->
+                    <div class="timer-wrapper">
+                        <div class="timer-display" id="timerDisplay">
+                            <i class="fas fa-hourglass-half"></i>
+                            <span id="timerText">⏱️ 00:00</span>
+                        </div>
+                        <div class="expected-time">
+                            <i class="fas fa-stopwatch"></i>
+                            Expected: <span id="expectedTime">55</span> min
+                        </div>
+                    </div>
+                    
+                    <!-- Buttons -->
+                    <div class="control-buttons">
+                        <button class="btn-start" id="startBtn">
+                            <i class="fas fa-play"></i> Start Cooking
+                        </button>
+                        <button class="btn-next" id="nextBtn" disabled>
+                            <i class="fas fa-step-forward"></i> Next Step
+                        </button>
+                        <button class="btn-reset" id="resetBtn">
+                            <i class="fas fa-redo"></i> Reset
+                        </button>
+                        <button class="btn-print" id="printBtn">
+                            <i class="fas fa-print"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="step-indicator">
+                        Step <span id="currentStep">0</span> of <span id="totalSteps">17</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
